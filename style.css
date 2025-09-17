@@ -1,0 +1,51 @@
+/* Fonte já carregada via link no head (google fonts) */
+* {
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #ffffff 0%, #9ca3af 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Animação de fade-in usada nas seções */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Efeito de digitação (cursor piscando) */
+.typing-animation {
+    border-right: 2px solid #ffffff;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 50% { border-color: #ffffff; }
+    51%, 100% { border-color: transparent; }
+}
+
+/* Pequenos ajustes responsivos/estéticos se necessário */
+@media (max-width: 768px) {
+    .text-5xl { font-size: 2rem; }
+    .md\:text-7xl { font-size: 2.5rem; }
+}
